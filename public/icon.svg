@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#1e222a"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#88c0d0" stroke-width="14" stroke-opacity="0.35"/>
+  <!-- Left & right cat ears -->
+  <polygon points="148,228 128,116 218,166" fill="#2e3440" stroke="#88c0d0" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="364,228 384,116 294,166" fill="#2e3440" stroke="#88c0d0" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="160,206 149,144 202,174" fill="#434c5e"/>
+  <polygon points="352,206 363,144 310,174" fill="#434c5e"/>
+  <!-- Head -->
+  <ellipse cx="256" cy="272" rx="124" ry="104" fill="#2e3440" stroke="#88c0d0" stroke-width="14"/>
+  <!-- Face mask -->
+  <ellipse cx="256" cy="288" rx="92" ry="74" fill="#eceff4"/>
+  <!-- Eyes -->
+  <ellipse cx="218" cy="274" rx="14" ry="18" fill="#2e3440"/>
+  <ellipse cx="294" cy="274" rx="14" ry="18" fill="#2e3440"/>
+  <circle cx="214" cy="267" r="5" fill="#eceff4"/>
+  <circle cx="290" cy="267" r="5" fill="#eceff4"/>
+  <!-- Smile -->
+  <path d="M236 306 Q256 326 276 306" fill="none" stroke="#2e3440" stroke-width="11" stroke-linecap="round"/>
+  <!-- Subtle cheeks -->
+  <ellipse cx="192" cy="304" rx="12" ry="7" fill="#a3be8c" fill-opacity="0.65"/>
+  <ellipse cx="320" cy="304" rx="12" ry="7" fill="#a3be8c" fill-opacity="0.65"/>
+</svg>

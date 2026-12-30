@@ -1,0 +1,6 @@
+{
+  "name": "Desk Buddy Hub",
+  "description": "Tablet desk companion for SM-P613 DerpFest with live hardware monitoring, Gemini AI chat, customizable Stream Deck, and Navidrome music streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
